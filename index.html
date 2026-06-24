@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paroisse EPC - Accueil</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Style personnalisé pour le carrousel */
+        .carousel-item { display: none; }
+        .carousel-item.active { display: block; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col">
+
+    <header class="bg-indigo-900 text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-3">
+                <img src="images/photo4.jpg" alt="Logo EPC" class="h-8 w-auto rounded-sm">
+                <div>
+                    <span class="font-bold text-lg block tracking-wide">Église Presbytérienne Camerounaise</span>
+                    <span class="text-xs text-indigo-200 block">Paroisse Locale</span>
+                </div>
+            </a>
+            
+            <nav class="hidden md:flex space-x-6 font-medium">
+                <a href="index.html" class="text-amber-400 hover:text-amber-300 transition">Accueil</a>
+                <a href="#annonces" class="hover:text-amber-300 transition">Annonces</a>
+                <a href="#evenements" class="hover:text-amber-300 transition">Événements</a>
+                <a href="enseignements.html" class="hover:text-amber-300 transition">Enseignements</a>
+                <a href="collectes.html" class="hover:text-amber-300 transition">Collectes</a>
+                <a href="#contacts" class="hover:text-amber-300 transition">Contacts</a>
+            </nav>
+
+            <div class="md:block">
+                <a href="https://wa.me/237693316839?text=Bonjour%20Secr%C3%A9tariat%20Paroisse%20EPC,%20je%20vous%20contacte%20depuis%20le%20site%20internet." 
+                   target="_blank" 
+                   class="bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 rounded-full text-sm font-bold transition flex items-center space-x-2 shadow-sm">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Secrétariat</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative w-full h-[450px] bg-slate-900 overflow-hidden shadow-inner">
+        <div class="carousel-item active relative w-full h-full transition-all duration-1000">
+            <img src="images/photo1.jpg" alt="Paroisse EPC" class="w-full h-full object-cover opacity-60">
+            <div class="absolute inset-0 flex flex-col justify-center items-center text-center p-4 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent">
+                <h1 class="text-white text-3xl md:text-5xl font-extrabold mb-2 drop-shadow-lg">Bienvenue à la Paroisse</h1>
+                <p class="text-amber-300 text-sm md:text-lg max-w-2xl font-light mb-4">
+                    Sous la direction spirituelle du <span class="font-semibold text-white">Révérend Pasteur MO MAMA</span>
+                </p>
+                <p class="text-slate-300 text-xs md:text-sm max-w-xl italic">"Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d'eux." — Matthieu 18:20</p>
+            </div>
+        </div>
+        <div class="carousel-item active relative w-full h-full transition-all duration-1000">
+            <img src="images/photo2.jpg" alt="Paroisse EPC" class="w-full h-full object-cover opacity-60">
+            <div class="absolute inset-0 flex flex-col justify-center items-center text-center p-4 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent">
+                <h1 class="text-white text-3xl md:text-5xl font-extrabold mb-2 drop-shadow-lg">Bienvenue à la Paroisse</h1>
+                <p class="text-amber-300 text-sm md:text-lg max-w-2xl font-light mb-4">
+                    Sous la direction spirituelle du <span class="font-semibold text-white">Révérend Pasteur MO MAMA</span>
+                </p>
+                <p class="text-slate-300 text-xs md:text-sm max-w-xl italic">"Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d'eux." — Matthieu 18:20</p>
+            </div>
+        </div>
+        <div class="carousel-item active relative w-full h-full transition-all duration-1000">
+            <img src="images/photo3.jpeg" alt="Paroisse EPC" class="w-full h-full object-cover opacity-60">
+            <div class="absolute inset-0 flex flex-col justify-center items-center text-center p-4 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent">
+                <h1 class="text-white text-3xl md:text-5xl font-extrabold mb-2 drop-shadow-lg">Bienvenue à la Paroisse</h1>
+                <p class="text-amber-300 text-sm md:text-lg max-w-2xl font-light mb-4">
+                    Sous la direction spirituelle du <span class="font-semibold text-white">Révérend Pasteur MO MAMA</span>
+                </p>
+                <p class="text-slate-300 text-xs md:text-sm max-w-xl italic">"Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d'eux." — Matthieu 18:20</p>
+            </div>
+        </div>
+        <div class="carousel-item relative w-full h-full transition-all duration-1000">
+            <img src="images/photo4.jpg" alt="Vie Communautaire" class="w-full h-full object-cover opacity-60">
+            <div class="absolute inset-0 flex flex-col justify-center items-center text-center p-4 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent">
+                <h1 class="text-white text-3xl md:text-5xl font-extrabold mb-4 drop-shadow-lg">Une Communauté Vivante & Unie</h1>
+                <p class="text-amber-300 text-lg md:text-xl max-w-2xl font-light">Partagez nos moments de culte, d'enseignement et de communion fraternelle.</p>
+            </div>
+        </div>
+
+        <button onclick="changeSlide(-1)" class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white p-3 rounded-full transition">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button onclick="changeSlide(1)" class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white p-3 rounded-full transition">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+    </section>
+
+    <section id="evenements" class="bg-amber-500 text-slate-950 py-6 shadow-md">
+        <div class="max-w-5xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between space-y-4 md:space-y-0">
+            <div class="flex items-center space-x-3">
+                <i class="fa-solid fa-calendar-check text-3xl animate-pulse"></i>
+                <div>
+                    <h3 class="font-bold text-lg uppercase tracking-wider">Prochain Grand Événement</h3>
+                    <p class="text-sm font-medium opacity-80">Culte Spécial d'Action de Grâce</p>
+                </div>
+            </div>
+            <div class="flex space-x-4 text-center font-mono text-xl md:text-2xl font-bold bg-slate-950 text-amber-400 p-3 rounded-lg shadow-inner">
+                <div><span id="days">00</span><span class="text-xs text-white block font-sans">Jours</span></div>
+                <div class="text-white">:</div>
+                <div><span id="hours">00</span><span class="text-xs text-white block font-sans">Heures</span></div>
+                <div class="text-white">:</div>
+                <div><span id="minutes">00</span><span class="text-xs text-white block font-sans">Min</span></div>
+                <div class="text-white">:</div>
+                <div><span id="seconds">00</span><span class="text-xs text-white block font-sans">Sec</span></div>
+            </div>
+        </div>
+    </section>
+
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 py-12 space-y-16">
+
+        <section id="annonces" class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+            <div class="text-center max-w-xl mx-auto mb-10">
+                <h2 class="text-3xl font-bold text-indigo-950 mb-2">Annonces & Communiqués</h2>
+                <p class="text-slate-500">Restez informé des dernières nouvelles et activités de nos différents groupes administratifs et associatifs.</p>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-2 mb-8 border-b border-slate-100 pb-4">
+                <button onclick="filterAnnonces('toutes')" class="tab-btn px-4 py-2 rounded-full text-sm font-semibold bg-indigo-900 text-white shadow-sm transition">Toutes</button>
+                <button onclick="filterAnnonces('dominicale')" class="tab-btn px-4 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">Dominicales</button>
+                <button onclick="filterAnnonces('femmes')" class="tab-btn px-4 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">Femmes (Chrétiennes)</button>
+                <button onclick="filterAnnonces('hommes')" class="tab-btn px-4 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">Hommes (Hommes Chrétiens)</button>
+                <button onclick="filterAnnonces('jeunes')" class="tab-btn px-4 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">Jeunesse (JEPC)</button>
+                <button onclick="filterAnnonces('generale')" class="tab-btn px-4 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">EPC Générale</button>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="annonce-card bg-slate-50 p-6 rounded-xl border border-slate-100 hover:shadow-md transition" data-theme="dominicale">
+                    <span class="bg-blue-100 text-blue-800 text-xs font-bold uppercase px-2.5 py-1 rounded-md">Dominicale</span>
+                    <h4 class="font-bold text-lg text-slate-900 mt-3 mb-2">Programme des Cultes de Dimanche</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">Le premier culte débutera à 07h30 (en langue locale) et le second culte à 10h00 (en français). Présence vivement souhaitée.</p>
+                </div>
+
+                <div class="annonce-card bg-slate-50 p-6 rounded-xl border border-slate-100 hover:shadow-md transition" data-theme="femmes">
+                    <span class="bg-purple-100 text-purple-800 text-xs font-bold uppercase px-2.5 py-1 rounded-md">Association des Femmes</span>
+                    <h4 class="font-bold text-lg text-slate-900 mt-3 mb-2">Réunion Mensuelle de l'Association</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">Toutes les mamans et sœurs sont conviées à la grande réunion de planification des activités sociales ce jeudi à partir de 16h00 dans la grande salle.</p>
+                </div>
+
+                <div class="annonce-card bg-slate-50 p-6 rounded-xl border border-slate-100 hover:shadow-md transition" data-theme="hommes">
+                    <span class="bg-emerald-100 text-emerald-800 text-xs font-bold uppercase px-2.5 py-1 rounded-md">Association des Hommes</span>
+                    <h4 class="font-bold text-lg text-slate-900 mt-3 mb-2">Travaux Communautaires d'Entretien</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">Les hommes de la paroisse se mobilisent ce samedi dès 06h00 pour le rafraîchissement des espaces verts et de la peinture de l'enceinte.</p>
+                </div>
+
+                <div class="annonce-card bg-slate-50 p-6 rounded-xl border border-slate-100 hover:shadow-md transition" data-theme="jeunes">
+                    <span class="bg-amber-100 text-amber-800 text-xs font-bold uppercase px-2.5 py-1 rounded-md">Jeunesse (JEPC)</span>
+                    <h4 class="font-bold text-lg text-slate-900 mt-3 mb-2">Répétition Générale de la Chorale</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">La jeunesse de l'EPC se réunira pour préparer les chants liturgiques du culte de la jeunesse. Rendez-vous vendredi soir à 18h00.</p>
+                </div>
+
+                <div class="annonce-card bg-slate-50 p-6 rounded-xl border border-slate-100 hover:shadow-md transition" data-theme="generale">
+                    <span class="bg-rose-100 text-rose-800 text-xs font-bold uppercase px-2.5 py-1 rounded-md">EPC Générale</span>
+                    <h4 class="font-bold text-lg text-slate-900 mt-3 mb-2">Ouverture des Travaux du Consistoire</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">Note d'information officielle concernant les dates du prochain rassemblement des pasteurs et anciens de notre consistoire régional.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="collectes" class="bg-indigo-950 text-white p-8 md:p-12 rounded-2xl shadow-xl relative overflow-hidden">
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(245,158,11,0.15),transparent)]"></div>
+            <div class="relative z-10 max-w-4xl mx-auto text-center space-y-6">
+                <span class="bg-amber-500 text-slate-950 text-xs font-extrabold uppercase px-3 py-1 rounded-full tracking-wider">Générosité & Offrandes</span>
+                <h2 class="text-3xl md:text-4xl font-bold">Soutenir les Projets de la Paroisse</h2>
+                <p class="text-indigo-200 max-w-xl mx-auto text-sm md:text-base">
+                    Participez de manière sécurisée aux collectes spéciales managées par le conseil paroissial sous la supervision du Révérend Pasteur MO MAMA.
+                </p>
+                
+                <div class="grid md:grid-cols-2 gap-6 pt-6 text-left text-slate-900">
+                    <div class="bg-white p-6 rounded-xl shadow-md border border-indigo-900/20 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-lg text-indigo-950 mb-2">Extension du Temple Central</h4>
+                            <p class="text-xs text-slate-500 mb-4">Objectif : Financer la toiture et l'achat des nouveaux bancs.</p>
+                            <div class="w-full bg-slate-100 rounded-full h-2.5 mb-4">
+                                <div class="bg-amber-500 h-2.5 rounded-full" style="width: 65%"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center text-sm">
+                            <span class="font-semibold text-slate-600">Avancement : 65%</span>
+                            <a href="collectes.html" class="bg-indigo-900 text-white hover:bg-indigo-800 font-bold px-3 py-1.5 rounded text-xs transition">Voir détails</a>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md border border-indigo-900/20 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-lg text-indigo-950 mb-2">Fonds d'Aide Sociale (Rations & Santé)</h4>
+                            <p class="text-xs text-slate-500 mb-4">Objectif : Soutenir les familles nécessiteuses et l'éducation des orphelins.</p>
+                            <div class="w-full bg-slate-100 rounded-full h-2.5 mb-4">
+                                <div class="bg-amber-500 h-2.5 rounded-full" style="width: 40%"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center text-sm">
+                            <span class="font-semibold text-slate-600">Avancement : 40%</span>
+                            <a href="collectes.html" class="bg-indigo-900 text-white hover:bg-indigo-800 font-bold px-3 py-1.5 rounded text-xs transition">Voir détails</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contacts" class="bg-slate-900 text-white pt-12 pb-6 border-t-4 border-amber-500">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-8 mb-8">
+            <div class="space-y-4">
+                <div class="flex items-center space-x-2 text-amber-400">
+                    <img src="images/photo4.jpg" alt="Logo EPC" class="h-6 w-auto brightness-110 rounded-sm">
+                    <span class="font-bold tracking-wider uppercase">Paroisse EPC</span>
+                </div>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Une communauté de foi, d'espérance et de charité rattachée à l'Église Presbytérienne Camerounaise. Ensemble pour l'avancement du royaume de Dieu.
+                </p>
+            </div>
+
+            <div class="space-y-4">
+                <h4 class="text-sm font-bold uppercase tracking-wider text-amber-400">Ressources & Pages</h4>
+                <ul class="space-y-2 text-sm text-slate-400">
+                    <li><a href="#annonces" class="hover:text-white transition"><i class="fa-solid fa-angle-right mr-2"></i>Communiqués</a></li>
+                    <li><a href="collectes.html" class="hover:text-white transition"><i class="fa-solid fa-angle-right mr-2"></i>Faire un Don</a></li>
+                    <li><a href="enseignements.html" class="hover:text-white transition"><i class="fa-solid fa-angle-right mr-2"></i>Espace Enseignements</a></li>
+                </ul>
+            </div>
+
+            <div class="space-y-4">
+                <h4 class="text-sm font-bold uppercase tracking-wider text-amber-400">Coordonnées de la Paroisse</h4>
+                <ul class="space-y-3 text-sm text-slate-400">
+                    <li class="flex items-center space-x-3">
+                        <i class="fa-solid fa-location-dot text-amber-500"></i>
+                        <span>Yaoundé, Cameroun</span>
+                    </li>
+                    <li class="flex items-center space-x-3">
+                        <i class="fa-solid fa-envelope text-amber-500"></i>
+                        <span>contact@eglise-epc-paroisse.cm</span>
+                    </li>
+                    <li class="flex items-center space-x-3">
+                        <i class="fa-solid fa-phone text-amber-500"></i>
+                        <span>+237 600 00 00 00 / Bureau du Pasteur</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 border-t border-slate-800 pt-6 text-center text-xs text-slate-500">
+            <p>&copy; 2026 Église Presbytérienne Camerounaise. Tous droits réservés.</p>
+            <p class="mt-1 text-slate-600">Déployé fièrement et sécurisé via les standards DevSecOps modernes.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 1. GESTION DU CARROUSEL D'IMAGES
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-item');
+        
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            currentSlide = (index + slides.length) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+
+        function changeSlide(direction) {
+            showSlide(currentSlide + direction);
+        }
+
+        // Changement automatique de slide toutes les 5 secondes
+        setInterval(() => { changeSlide(1); }, 5000);
+
+
+        // 2. FILTRE DE LA SECTION ANNONCES (ONGLETS)
+        function filterAnnonces(theme) {
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-indigo-900', 'text-white', 'shadow-sm');
+                btn.classList.add('bg-slate-100', 'text-slate-600');
+            });
+            event.target.classList.add('bg-indigo-900', 'text-white', 'shadow-sm');
+
+            const cards = document.querySelectorAll('.annonce-card');
+            cards.forEach(card => {
+                if (theme === 'toutes' || card.getAttribute('data-theme') === theme) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+
+        // 3. COMPTE À REBOURS (TIMER)
+        const targetDate = new Date();
+        targetDate.setDate(targetDate.getDate() + 10);
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const difference = targetDate - now;
+
+            const d = Math.floor(difference / (1000 * 60 * 60 * 24));
+            const h = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const m = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+            const s = Math.floor((difference % (1000 * 60)) / 1000);
+
+            document.getElementById('days').innerText = d < 10 ? '0' + d : d;
+            document.getElementById('hours').innerText = h < 10 ? '0' + h : h;
+            document.getElementById('minutes').innerText = m < 10 ? '0' + m : m;
+            document.getElementById('seconds').innerText = s < 10 ? '0' + s : s;
+        }
+        
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+    </script>
+</body>
+</html>

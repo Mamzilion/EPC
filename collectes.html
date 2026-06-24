@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paroisse EPC - Collectes & Offrandes</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Style pour le carrousel */
+        .carousel-item { display: none; }
+        .carousel-item.active { display: block; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col">
+
+    <!-- HEADER / EN-TÊTE -->
+    <header class="bg-indigo-900 text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- Logo / Titre -->
+            <a href="index.html" class="flex items-center space-x-3">
+                <img src="images/photo4.jpg" alt="Logo EPC" class="h-8 w-auto">
+                <div>
+                    <span class="font-bold text-lg block tracking-wide">Église Presbytérienne Camerounaise</span>
+                    <span class="text-xs text-indigo-200 block">Paroisse Locale</span>
+                </div>
+            </a>
+            
+            <!-- Navigation corrigée pour basculer d'une page à l'autre sans bug -->
+            <nav class="hidden md:flex space-x-6 font-medium">
+                <a href="index.html" class="hover:text-amber-300 transition">Accueil</a>
+                <a href="index.html#annonces" class="hover:text-amber-300 transition">Annonces</a>
+                <a href="index.html#evenements" class="hover:text-amber-300 transition">Événements</a>
+                <a href="enseignements.html" class="hover:text-amber-300 transition">Enseignements</a>
+                <a href="collectes.html" class="text-amber-400 hover:text-amber-300 transition">Collectes</a>
+                <a href="#contacts" class="hover:text-amber-300 transition">Contacts</a>
+            </nav>
+
+            <!-- Bouton Contact WhatsApp Secrétariat -->
+            <div class="md:block">
+                <a href="https://wa.me/237693316839?text=Bonjour%20Secr%C3%A9tariat%20Paroisse%20EPC,%20je%20vous%20contacte%20depuis%20le%20site%20internet%20au%20sujet%20d'une%20offrande." 
+                   target="_blank" 
+                   class="bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 rounded-full text-sm font-bold transition flex items-center space-x-2 shadow-sm">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Secrétariat</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- CARROUSEL D'IMAGES (Identique à la page d'accueil) -->
+    <section class="relative w-full h-[350px] bg-slate-900 overflow-hidden shadow-inner">
+        <!-- Image 1 -->
+        <div class="carousel-item active relative w-full h-full transition-all duration-1000">
+            <img src="images/photo1.jpg" alt="Paroisse EPC" class="w-full h-full object-cover opacity-60">
+            <div class="absolute inset-0 flex flex-col justify-center items-center text-center p-4 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent">
+                <h1 class="text-white text-3xl md:text-4xl font-extrabold mb-2 drop-shadow-lg">Soutenir les Grands Chantiers</h1>
+                <p class="text-amber-300 text-sm md:text-base max-w-2xl font-light">"Chacun donne ce qu'il a résolu en son cœur, avec joie."</p>
+            </div>
+        </div>
+        <!-- Image 2 -->
+        <div class="carousel-item relative w-full h-full transition-all duration-1000">
+            <img src="images/photo2.jpg" alt="Vie Communautaire" class="w-full h-full object-cover opacity-60">
+            <div class="absolute inset-0 flex flex-col justify-center items-center text-center p-4 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent">
+                <h1 class="text-white text-3xl md:text-4xl font-extrabold mb-2 drop-shadow-lg">Une Gestion Claire & Transparente</h1>
+                <p class="text-amber-300 text-sm md:text-base max-w-2xl font-light">Bâtissons ensemble l'infrastructure spirituelle et physique de notre communauté.</p>
+            </div>
+        </div>
+
+        <!-- Flèches du Carrousel -->
+        <button onclick="changeSlide(-1)" class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white p-2 rounded-full transition">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button onclick="changeSlide(1)" class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white p-2 rounded-full transition">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+    </section>
+
+    <!-- BANNIÈRE DES TITRES -->
+    <section class="bg-gradient-to-r from-indigo-950 to-slate-900 text-white py-10 shadow-inner">
+        <div class="max-w-7xl mx-auto px-4 text-center space-y-3">
+            <span class="text-amber-400 font-mono text-sm tracking-widest uppercase">Générosité & Action de Grâce</span>
+            <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">Soutenir l'Œuvre du Seigneur</h2>
+            <p class="text-indigo-200 max-w-2xl mx-auto text-xs md:text-sm font-light">
+                Sous la direction spirituelle du **Révérend Pasteur MO MAMA**
+            </p>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 py-12 space-y-12">
+        
+        <!-- INTRO DU CONTEXTE LOCAL -->
+        <div class="bg-white p-6 md:p-8 rounded-2xl border border-slate-100 shadow-sm flex flex-col md:flex-row items-center gap-6">
+            <div class="bg-amber-100 text-amber-800 p-4 rounded-xl text-3xl">
+                <i class="fa-solid fa-hand-holding-heart"></i>
+            </div>
+            <div class="space-y-1">
+                <h3 class="font-bold text-xl text-indigo-950">Pourquoi votre soutien compte ?</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Vos contributions financières permettent non seulement l'entretien des infrastructures physiques de notre église à Yaoundé, mais elles propulsent également l'élan social, les actions de soutien de la JEPC et l'assistance aux familles de notre communauté sous la supervision du **Révérend Pasteur MO MAMA**.
+                </p>
+            </div>
+        </div>
+
+        <!-- LISTE DÉTAILLÉE DES PROJETS / COLLECTES -->
+        <div class="grid md:grid-cols-2 gap-8">
+            
+            <!-- Projet 1 : Extension du Temple -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between">
+                <div class="p-6 space-y-4">
+                    <div class="flex justify-between items-start">
+                        <span class="bg-indigo-100 text-indigo-800 text-xs font-bold uppercase px-2.5 py-1 rounded">Chantier National / Local</span>
+                        <span class="text-amber-600 font-bold text-sm"><i class="fa-solid fa-triangle-exclamation mr-1"></i> Urgent</span>
+                    </div>
+                    <h3 class="font-bold text-xl text-indigo-950">Projet d'Extension du Temple Central</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Afin de mieux accueillir les fidèles lors du second culte dominical, nous élargissons les nefs latérales et remplaçons l'ancienne toiture. L'achat de 50 nouveaux bancs en bois massif est également planifié.
+                    </p>
+                    
+                    <!-- Barre de progression -->
+                    <div class="space-y-1 pt-2">
+                        <div class="flex justify-between text-xs font-semibold text-slate-500">
+                            <span>Progression du budget</span>
+                            <span>65% Réalisé</span>
+                        </div>
+                        <div class="w-full bg-slate-100 rounded-full h-3">
+                            <div class="bg-indigo-900 h-3 rounded-full" style="width: 65%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-50 px-6 py-4 border-t border-slate-100 flex justify-between items-center">
+                    <span class="text-xs text-slate-400 font-mono">ID Projet: EPC-EXT-2026</span>
+                    <a href="https://wa.me/237693316839?text=Bonjour%20Secr%C3%A9tariat,%20je%20souhaite%20contribuer%20au%20projet%20d'Extension%20du%20Temple%20Central." 
+                       target="_blank" 
+                       class="bg-indigo-900 hover:bg-indigo-800 text-white font-bold px-4 py-2 rounded-lg text-xs transition flex items-center space-x-2">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <span>Envoyer ma contribution</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Projet 2 : Aide Sociale & Rations -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between">
+                <div class="p-6 space-y-4">
+                    <div class="flex justify-between items-start">
+                        <span class="bg-emerald-100 text-emerald-800 text-xs font-bold uppercase px-2.5 py-1 rounded">Œuvre Sociale</span>
+                        <span class="text-emerald-600 font-bold text-sm"><i class="fa-solid fa-circle-check mr-1"></i> Continu</span>
+                    </div>
+                    <h3 class="font-bold text-xl text-indigo-950">Fonds d'Entraide et Rations Alimentaires</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Ce fonds géré par le conseil des anciens de la paroisse est dédié à la prise en charge médicale d'urgence, à l'achat de kits scolaires pour les orphelins et à l'approvisionnement des paniers de solidarité pour les personnes vulnérables.
+                    </p>
+                    
+                    <!-- Barre de progression -->
+                    <div class="space-y-1 pt-2">
+                        <div class="flex justify-between text-xs font-semibold text-slate-500">
+                            <span>Objectif Mensuel</span>
+                            <span>40% Collecté</span>
+                        </div>
+                        <div class="w-full bg-slate-100 rounded-full h-3">
+                            <div class="bg-emerald-600 h-3 rounded-full" style="width: 40%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-50 px-6 py-4 border-t border-slate-100 flex justify-between items-center">
+                    <span class="text-xs text-slate-400 font-mono">ID Projet: EPC-SOC-2026</span>
+                    <a href="https://wa.me/237693316839?text=Bonjour%20Secr%C3%A9tariat,%20je%20souhaite%20contribuer%20au%20Fonds%20d'Entraide%20et%20Social." 
+                       target="_blank" 
+                       class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-4 py-2 rounded-lg text-xs transition flex items-center space-x-2">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <span>Envoyer ma contribution</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- MENTIONS DE SÉCURITÉ / TRANSPARENCE -->
+        <div class="bg-slate-900 text-slate-300 p-8 rounded-2xl border border-slate-800 shadow-xl space-y-4">
+            <h4 class="font-bold text-sm uppercase tracking-wider text-amber-400 flex items-center gap-2">
+                <i class="fa-solid fa-shield-halved"></i> Transparence & Traçabilité des Dons
+            </h4>
+            <p class="text-xs md:text-sm leading-relaxed text-slate-400">
+                Afin de garantir une gestion rigoureuse sous l'œil bienveillant du conseil paroissial dirigé par le **Révérend Pasteur MO MAMA**, toutes les offrandes, dîmes ou dons spéciaux font l'objet d'un reçu d'église délivré par le secrétariat.
+            </p>
+        </div>
+
+    </main>
+
+    <!-- FOOTER / PIED DE PAGE -->
+    <footer id="contacts" class="bg-slate-900 text-white pt-12 pb-6 border-t-4 border-amber-500">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-8 mb-8">
+            <!-- À propos -->
+            <div class="space-y-4">
+                <div class="flex items-center space-x-2 text-amber-400">
+                    <img src="images/photo4.jpg" alt="Logo EPC" class="h-6 w-auto brightness-110">
+                    <span class="font-bold tracking-wider uppercase">Paroisse EPC</span>
+                </div>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Une communauté de foi, d'espérance et de charité rattachée à l'Église Presbytérienne Camerounaise.
+                </p>
+            </div>
+
+            <!-- Liens utiles -->
+            <div class="space-y-4">
+                <h4 class="text-sm font-bold uppercase tracking-wider text-amber-400">Ressources & Pages</h4>
+                <ul class="space-y-2 text-sm text-slate-400">
+                    <li><a href="index.html#annonces" class="hover:text-white transition"><i class="fa-solid fa-angle-right mr-2"></i>Communiqués</a></li>
+                    <li><a href="collectes.html" class="hover:text-white transition"><i class="fa-solid fa-angle-right mr-2"></i>Faire un Don</a></li>
+                    <li><a href="enseignements.html" class="hover:text-white transition"><i class="fa-solid fa-angle-right mr-2"></i>Espace Enseignements</a></li>
+                </ul>
+            </div>
+
+            <!-- Contacts Directs -->
+            <div class="space-y-4">
+                <h4 class="text-sm font-bold uppercase tracking-wider text-amber-400">Coordonnées de la Paroisse</h4>
+                <ul class="space-y-3 text-sm text-slate-400">
+                    <li class="flex items-center space-x-3">
+                        <i class="fa-solid fa-location-dot text-amber-500"></i>
+                        <span>Yaoundé, Cameroun</span>
+                    </li>
+                    <li class="flex items-center space-x-3">
+                        <i class="fa-solid fa-envelope text-amber-500"></i>
+                        <span>contact@eglise-epc-paroisse.cm</span>
+                    </li>
+                    <li class="flex items-center space-x-3">
+                        <i class="fa-solid fa-phone text-amber-500"></i>
+                        <span>+237 600 00 00 00 / Bureau du Pasteur</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 border-t border-slate-800 pt-6 text-center text-xs text-slate-500">
+            <p>&copy; 2026 Église Presbytérienne Camerounaise. Tous droits réservés.</p>
+            <p class="mt-1 text-slate-600">Déployé fièrement et sécurisé via les standards DevSecOps modernes.</p>
+        </div>
+    </footer>
+
+    <!-- LOGIQUE JAVASCRIPT RE-INTÉGRÉE -->
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-item');
+        
+        function showSlide(index) {
+            if(slides.length === 0) return;
+            slides.forEach(slide => slide.classList.remove('active'));
+            currentSlide = (index + slides.length) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+
+        function changeSlide(direction) {
+            showSlide(currentSlide + direction);
+        }
+
+        // Auto-slide toutes les 5 secondes
+        setInterval(() => { changeSlide(1); }, 5000);
+    </script>
+</body>
+</html>
